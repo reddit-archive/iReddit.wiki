@@ -16,4 +16,6 @@ You should then be able to build iReddit.
 
 Please please please confine discussion to reddit code instead of using this as a soapbox to talk to the admins. In particular, use /r/ideasfortheadmins for feature ideas and /r/bugs for bugs unless you're planning to write a patch. If you have general reddit questions, try /r/help.
 
-To see an explanation of recent user-facing changes to reddit (and the code behind them), check out /r/changelog.
+To see an explanation of recent user-facing changes to reddit (and the code behind them), check out /r/changelog. 
+
+Special thanks: [zapper.co.uk](https://zapper.co.uk/)
